@@ -1,0 +1,7 @@
+variant,games,wins,draws,losses,score_rate,ci_low,ci_high
+Full evaluation,100,50,0,50,0.5,0.404,0.596
+Without center,100,46,9,45,0.505,0.409,0.601
+Without three,100,41,7,52,0.445,0.351,0.543
+Without two,100,45,6,49,0.48,0.385,0.577
+Without opp_three,100,38,0,62,0.38,0.291,0.478
+No heuristic,100,13,7,80,0.165,0.105,0.25

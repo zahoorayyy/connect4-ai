@@ -1,0 +1,4 @@
+budget_s,fixed_depth,games,wins,draws,losses,score_rate,ci_low,ci_high,iter_avg_time_ms,fixed_avg_time_ms
+0.05,4,40,22,3,15,0.588,0.434,0.726,56.9,13.6
+0.1,5,40,20,3,17,0.537,0.387,0.682,103.5,64.3
+0.25,5,40,20,1,19,0.512,0.363,0.659,229.5,102.8

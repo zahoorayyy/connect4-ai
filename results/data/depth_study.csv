@@ -1,0 +1,5 @@
+depth,games_each,score_vs_random,wins_losses_draws_vs_random,score_vs_minimax_d2,ci_low_vs_minimax_d2,ci_high_vs_minimax_d2,wins_losses_draws_vs_minimax_d2,avg_nodes,avg_time_ms,avg_table_entries
+2,100,1.0,100/0/0,0.915,0.844,0.955,91/8/1,26,2.83,7
+4,100,1.0,100/0/0,0.99,0.946,0.998,99/1/0,395,34.18,100
+6,100,1.0,100/0/0,1.0,0.963,1.0,100/0/0,3567,341.78,829
+8,100,1.0,100/0/0,1.0,0.963,1.0,100/0/0,25591,1884.7,5832
